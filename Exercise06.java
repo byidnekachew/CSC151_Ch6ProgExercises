@@ -1,6 +1,6 @@
 /*
- * Name: 
- * Purpose: 
+ * Name: Investment Value Calculator
+ * Purpose: Calculates the value of an investment at the end of each year and displays a table.
  * Programmer: Biruk Yidnekachew
  * Date: 17 September 2025
  */
@@ -25,7 +25,7 @@ public class Exercise06  {
         System.out.print("Enter the amount of years you plan to accrue interest: ");
         years = keyboard.nextInt();
         
-        // Prints max number and the amount of occurences
+        // Returns table of investment values at the end of each year
         System.out.println("\nAmount Invested: $" + investmentAmount + " || APY: " + annualInterestRate + "%");
         System.out.println("Years\t||\tFuture Value");
         for(int i = 1; i <= years; i++){
@@ -33,13 +33,13 @@ public class Exercise06  {
         }
     }
 
-    /*
-    * Method Purpose
-    * @param datatype name
-    * @return datatype name
-    * @author
-    * @version
-    * @throws Exception ...description
+    /**
+    * Calculates compound interest
+    * @param double investmentAmount
+    * @param double annualInterestRate
+    * @param int years
+    * @return The value of an investment after a certain number of years based on an initial amount and annual interest rate
+    * @author Biruk Yidnekachew
     */
     public static double futureInvestmentValue(double investmentAmount, double annualInterestRate, int years){
         return (investmentAmount * (Math.pow((1 + (annualInterestRate/1200)), (years * 12))));
